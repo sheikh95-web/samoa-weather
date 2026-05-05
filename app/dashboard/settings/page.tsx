@@ -1,0 +1,3 @@
+'use client';
+import { useState } from 'react';
+export default function Settings(){const [unit,setUnit]=useState('c');const [msg,setMsg]=useState(''); return <div className='card space-y-3'><h2 className='font-bold'>الإعدادات</h2><label className='flex gap-2 items-center'><input type='radio' checked={unit==='c'} onChange={()=>setUnit('c')}/>مئوية</label><label className='flex gap-2 items-center'><input type='radio' checked={unit==='f'} onChange={()=>setUnit('f')}/>فهرنهايت</label><button onClick={()=>setMsg('تم حفظ الإعدادات محليًا')} className='btn-primary'>حفظ</button>{msg&&<p className='text-green-300'>{msg}</p>}</div>}

@@ -1,0 +1,3 @@
+import Navbar from '@/components/Navbar';
+import Link from 'next/link';
+export default function Home(){return <main><Navbar/><section className='mx-auto max-w-6xl py-20 px-4 grid md:grid-cols-2 gap-8 items-center'><div className='space-y-4'><h1 className='text-4xl font-extrabold'>تابع الطقس بدقة مع تقويم هجري والنجوم الزراعية الحضرمية</h1><p className='text-slate-300'>تطبيق احترافي للمستخدم العام يساعدك على فهم حالة الطقس والتوقعات اليومية بسهولة.</p><Link href='/dashboard' className='btn-primary inline-block'>ابدأ الآن</Link></div><div className='card'><p>✔️ دعم العربية و RTL</p><p>✔️ توقعات مطر وسحب وحرارة</p><p>✔️ نجوم زراعية حضرمية</p></div></section></main>}
