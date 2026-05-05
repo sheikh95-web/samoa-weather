@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-slate-950 text-slate-100; }
+.card { @apply bg-slate-900/60 border border-slate-800 rounded-2xl p-5; }
+.input { @apply w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand; }
+.btn { @apply rounded-xl px-4 py-2 font-medium transition; }
+.btn-primary { @apply btn bg-brand hover:bg-brand-dark text-white; }
+.btn-ghost { @apply btn bg-slate-800 hover:bg-slate-700; }

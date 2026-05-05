@@ -1,0 +1,4 @@
+'use client';
+import Link from 'next/link'; import { useEffect, useState } from 'react'; import { SavedLocation } from '@/lib/types';
+export default function Locations(){const [items,setItems]=useState<SavedLocation[]>([]); useEffect(()=>{setItems(JSON.parse(localStorage.getItem('saved_locations')||'[]'));},[]);
+return <div className='card'><div className='flex justify-between mb-3'><h2 className='font-bold'>المواقع المحفوظة</h2><Link href='/dashboard/locations/new' className='btn-primary'>إضافة</Link></div>{items.length===0?<p>لا توجد مواقع محفوظة.</p>:<ul className='space-y-2'>{items.map(i=><li key={i.id} className='rounded-lg bg-slate-800 p-3 flex justify-between'><div><p>{i.name}</p><p className='text-sm text-slate-400'>{i.latitude}, {i.longitude}</p></div><Link href={`/dashboard/locations/${i.id}`} className='btn-ghost'>تفاصيل</Link></li>)}</ul>}</div>}
